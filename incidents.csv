@@ -1,0 +1,11 @@
+id,titre,description,service,date
+1,Panne serveur,Serveur principal hors ligne,IT,2022-05-14
+2,Fuite d'eau,Dégât des eaux dans le bureau RH,Maintenance,2023-01-22
+3,Erreur de paie,Salaire incorrect versé,Finance,2022-11-30
+4,Accès refusé,Problème d’authentification sur intranet,IT,2023-03-09
+5,Retard livraison,Commande fournisseur non reçue,Logistique,2021-09-12
+6,Incident réseau,Connexion Internet instable,IT,2022-07-01
+7,Bug logiciel,Erreur dans le CRM,Marketing,2023-04-18
+8,Courrier perdu,Document confidentiel égaré,Logistique,2021-10-25
+9,Erreur comptable,Mauvaise saisie de facture,Finance,2022-03-05
+10,Panne ascenseur,Ascenseur bloqué au 3e étage,Maintenance,2023-06-07
